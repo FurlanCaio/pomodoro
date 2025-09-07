@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+#tempo {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 4rem;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #4CAF50; /* verde agradável */
+    width: 220px;
+    text-align: center;
+    margin: 40px auto;
+    padding: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+button {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1rem;
+    padding: 12px 25px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+#iniciar {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#iniciar:hover {
+    background-color: #45a049;
+}
+
+#pausar {
+    background-color: #f39c12;
+    color: white;
+}
+
+#pausar:hover {
+    background-color: #e08e0b;
+}
+
+#resetar {
+    background-color: #e74c3c;
+    color: white;
+}
+
+#resetar:hover {
+    background-color: #c0392b;
+}
+
+div.botao-container {
+    text-align: center;
+}
+
+#centro {
+    text-align: center;
+}
+
+    </style>
+</head>
+<body>
+    <div id="tempo"></div>
+    <div id="centro">
+
+        <button id="iniciar">Iniciar</button>
+        <button id="pausar">Pausar</button>
+        <button id="resetar">Resetar</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
